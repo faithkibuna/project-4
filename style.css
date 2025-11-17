@@ -1,0 +1,17 @@
+body {
+  background-color: blanchedalmond;
+}
+
+.container {
+  width: 300px;
+  margin: auto;
+  padding: 20px;
+  text-align: center;
+  background-color: brown;
+}
+.input {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  background-color: blue;
+}
